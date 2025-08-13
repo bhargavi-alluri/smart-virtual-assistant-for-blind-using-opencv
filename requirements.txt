@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+pyttsx3
+SpeechRecognition
+pyaudio
+pytesseract
+pyautogui
+Pillow
+deepface
